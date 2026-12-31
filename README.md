@@ -47,3 +47,5 @@ Analyze and compare in store and online sales across Connecticut and New York fr
 - 198.73% revenue growth in 2025 compared to 2024 in Connecticut. 
 - Technology & Accessories is the highest revenue generating category.
 - General books has the highest proportion of revenue generated online. 
+## Link to Recorded Presentation
+https://drive.google.com/file/d/1_TAhUxMMmt8DY8azvcPfj2Ow1T57j4Xc/view?usp=sharing
