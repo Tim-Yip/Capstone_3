@@ -1,7 +1,7 @@
 # East Region Sales Analysis
 ## Project Overview
 Analyze and compare in store and online sales across Connecticut and New York from 2022 - 2025 to identify trends, product performance, and opportunities for growth. 
-### Project Obhectives
+### Project Objectives
 - Analyze monthly and annual trends.
 - Compare in store and online sales.
 - Identify highest revenue generating category.
